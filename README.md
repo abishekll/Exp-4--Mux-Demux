@@ -15,7 +15,8 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
- input  wire A,      // input line 0
+module mux2to1 (
+    input  wire A,      // input line 0
     input  wire B,      // input line 1
     input  wire S,      // select line
     output wire Y       // output
@@ -35,7 +36,8 @@ endmodule
 
 
 ## **Testbench Program
-```    reg  A, B, S, D;
+module tb4;
+    reg  A, B, S, D;
     wire Y;
     wire Y0, Y1;
  
@@ -81,10 +83,8 @@ endmodule
 endmodule
 
 
-## Truth Table
-<img width="573" height="154" alt="653631908-96dd3fa2-7747-402d-b88f-17c11e28fcbb" src="https://github.com/user-attachments/assets/fe0153ff-2421-4f76-8fa2-919c08398bb9" />
-<img width="583" height="90" alt="653632761-4bc21b52-1db5-4302-afab-ebb0b9d5a74b" src="https://github.com/user-attachments/assets/c146bdd5-ef8b-4273-806b-4c4b9e92dc8c" />
 
+## Truth Table
 
 ### 2:1 Multiplexer
 
@@ -147,11 +147,7 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-
-<img width="1600" height="900" alt="726773880-8cc9c5ef-d6e8-46d1-ba69-79ec7beebecb" src="https://github.com/user-attachments/assets/3880e3e6-e797-46cb-91a0-0425589331fa" />
-
-<img width="975" height="213" alt="image" src="https://github.com/user-attachments/assets/70a14dd4-141c-4b9a-a74a-db10f4a358df" />
-
+<img width="1920" height="1080" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/a2674acb-9790-4ea8-b5ae-02fa47877cad" />
 
 ## Viva-Voce Questions
 
